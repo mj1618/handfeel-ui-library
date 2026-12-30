@@ -1,7 +1,7 @@
-# This library is now called handfeel-ux-library
+# This is now called handfeel-ux-atlas
 
-- **Site:** https://mj1618.github.io/handfeel-ux-library/
-- **Repository:** https://github.com/mj1618/handfeel-ux-library
+- **Site:** https://mj1618.github.io/handfeel-ux-atlas/
+- **Repository:** https://github.com/mj1618/handfeel-ux-atlas
 
 This small repository only keeps the old web address working: every page at `https://mj1618.github.io/handfeel-ui-library/` leads to the same page at the new address, and the text files for agents (`llms.txt`, `index/`, `skills/`) can still be read here.
 
@@ -10,5 +10,5 @@ This small repository only keeps the old web address working: every page at `htt
 Cloned the library before 30 December 2026? Point your copy at the new repository:
 
 ```
-git remote set-url origin https://github.com/mj1618/handfeel-ux-library.git
+git remote set-url origin https://github.com/mj1618/handfeel-ux-atlas.git
 ```
